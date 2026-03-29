@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-50 text-dark-900 font-sans antialiased;
+  }
+  
+  * {
+    @apply border-dark-200;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-dark-100 rounded-lg shadow-lg border border-dark-200;
+  }
+  
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium transition-all duration-200;
+  }
+  
+  .btn-primary {
+    @apply bg-primary-600 text-white hover:bg-primary-700 active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply bg-dark-200 text-dark-900 hover:bg-dark-300 active:scale-95;
+  }
+  
+  .btn-danger {
+    @apply bg-red-600 text-white hover:bg-red-700 active:scale-95;
+  }
+  
+  .input {
+    @apply bg-dark-100 border border-dark-200 rounded-lg px-4 py-2 text-dark-900 placeholder-dark-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+  }
+  
+  .badge {
+    @apply px-2 py-1 rounded text-xs font-semibold;
+  }
+  
+  .badge-critical {
+    @apply bg-purple-900 text-purple-100;
+  }
+  
+  .badge-high {
+    @apply bg-red-900 text-red-100;
+  }
+  
+  .badge-medium {
+    @apply bg-orange-900 text-orange-100;
+  }
+  
+  .badge-low {
+    @apply bg-yellow-900 text-yellow-100;
+  }
+  
+  .badge-info {
+    @apply bg-blue-900 text-blue-100;
+  }
+  
+  .badge-running {
+    @apply bg-green-900 text-green-100 animate-pulse;
+  }
+  
+  .badge-pending {
+    @apply bg-gray-700 text-gray-100;
+  }
+  
+  .badge-completed {
+    @apply bg-blue-900 text-blue-100;
+  }
+  
+  .badge-failed {
+    @apply bg-red-900 text-red-100;
+  }
+  
+  .badge-paused {
+    @apply bg-yellow-900 text-yellow-100;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 10px currentColor;
+  }
+  
+  .scan-line {
+    background: linear-gradient(90deg, transparent, rgba(14, 165, 233, 0.5), transparent);
+    animation: scan 2s ease-in-out infinite;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-dark-300 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-dark-400;
+}
+
+/* Code blocks */
+code {
+  @apply bg-dark-200 px-1 py-0.5 rounded text-sm font-mono;
+}
+
+pre {
+  @apply bg-dark-200 p-4 rounded-lg overflow-x-auto font-mono text-sm;
+}
